@@ -1,0 +1,21 @@
+[project]
+name = "market-research-scientist"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.135.1",
+    "langchain>=1.2.10",
+    "langchain-community>=0.4.1",
+    "langchain-core>=1.2.17",
+    "langchain-huggingface>=1.2.1",
+    "langchain-openai>=1.1.10",
+    "langchain-tavily>=0.2.17",
+    "langgraph>=1.0.10",
+    "lxml-html-clean>=0.4.4",
+    "newspaper3k>=0.2.8",
+    "requests>=2.32.5",
+    "streamlit>=1.55.0",
+    "uvicorn>=0.41.0",
+]
